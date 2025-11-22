@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pots</title>
+</head>
+<body>
+    <h1>Blog posts</h1>
+    
+    {% for post in object_list %}
+    
+        <h4><a href="{% url 'post-detail' post.pk %}">{{ post.title }}</a></h4>
+        <hr>
+       <p>{{ post.content }}</p>
+    
+    {% endfor %}
+    
+    
+    <a href="{% url 'home' %}">Back</a>
+</body>
+</html>
